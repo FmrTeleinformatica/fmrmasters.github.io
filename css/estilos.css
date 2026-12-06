@@ -6,7 +6,7 @@
 
 body {
   font-family: "Roboto", sans-serif;
-  background-image: url(/HTML/imagenes/paisaje2.jpg);
+  background-image: url("../img/paisaje2.jpg");
   background-size: cover;
   /* Ajusta la imagen de fondo para cubrir todo el área del cuerpo */
   background-position: top;
